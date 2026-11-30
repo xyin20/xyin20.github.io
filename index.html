@@ -8,8 +8,8 @@
   <meta name="theme-color" content="#202d2b">
   <link rel="canonical" href="https://xyin20.github.io/">
   <link rel="icon" href="assets/favicon.png" type="image/png">
-  <link rel="stylesheet" href="styles.css?v=workstation">
-  <script src="drawers.js?v=workstation" defer></script>
+  <link rel="stylesheet" href="styles.css?v=drawer-cabinet">
+  <script src="drawers.js?v=drawer-cabinet" defer></script>
   <meta property="og:type" content="website">
   <meta property="og:title" content="Xiaoyun Yin’s Desk | Human–AI Design and Research">
   <meta property="og:description" content="Explore an interactive archive of human–AI projects, publications, and experience.">
@@ -74,14 +74,50 @@
         </div>
       </div>
       <div class="desk-edge">
-        <a class="edge-handle" href="#work">Explore the drawers <span aria-hidden="true">↓</span></a>
+        <div class="edge-navigation">
+          <a class="edge-handle" href="#news">Recent news <span aria-hidden="true">↓</span></a>
+          <a class="edge-handle" href="#work">Explore the drawers <span aria-hidden="true">↓</span></a>
+        </div>
       </div>
       <div class="desk-under">
+        <div class="under-layout">
+          <section class="news" id="news" aria-labelledby="news-title">
+            <div class="archive-heading">
+              <h2 id="news-title">Recent news</h2>
+              <p>Select a poster to unroll it.</p>
+            </div>
+            <div class="news-rack">
+              <details class="news-poster" id="news-aspire" name="desk-news">
+                <summary class="poster-roll">
+                  <span class="poster-core" aria-hidden="true"></span>
+                  <span class="poster-label"><time datetime="2026-10">Oct 2026</time><span>HFES ASPIRE talk</span></span>
+                  <span class="poster-indicator" aria-hidden="true"></span>
+                </summary>
+                <div class="poster-slot"><p class="poster-sheet">Presented a lightning talk on mutual adaptation at HFES ASPIRE in Reno.</p></div>
+              </details>
+              <details class="news-poster" id="news-jahns" name="desk-news">
+                <summary class="poster-roll">
+                  <span class="poster-core" aria-hidden="true"></span>
+                  <span class="poster-label"><time datetime="2026-06">Jun 2026</time><span>Dieter W. Jahns Award</span></span>
+                  <span class="poster-indicator" aria-hidden="true"></span>
+                </summary>
+                <div class="poster-slot"><p class="poster-sheet">Named a recipient of the <a href="https://www.hfes.org/AMP_EDN/1655/Student-Wins-Annual-DWJ%E2%80%AFAward-788.amp.html">Dieter W. Jahns Student Award</a> for research on trust in interconnected human–AI teams.</p></div>
+              </details>
+              <details class="news-poster" id="news-cscw" name="desk-news">
+                <summary class="poster-roll">
+                  <span class="poster-core" aria-hidden="true"></span>
+                  <span class="poster-label"><time datetime="2026-05">May 2026</time><span>New human–AI trust paper</span></span>
+                  <span class="poster-indicator" aria-hidden="true"></span>
+                </summary>
+                <div class="poster-slot"><p class="poster-sheet">Our <a href="#cscw-trust-contagion">study of trust across human–AI teams</a> appeared in Proceedings of the ACM on Human-Computer Interaction.</p></div>
+              </details>
+            </div>
+          </section>
 
       <section class="work" id="work" aria-labelledby="work-title">
         <div class="archive-heading" id="vision">
           <h2 id="work-title">Archive drawers</h2>
-          <p>Pull a handle or select a drawer to browse its files.</p>
+          <p>Pull a handle or select a drawer to open it.</p>
         </div>
         <div class="archive-cabinet">
       <details class="archive-drawer project-archive" id="research" name="desk-archive">
@@ -95,6 +131,8 @@
         </summary>
         <div class="drawer-slot">
           <div class="drawer-interior">
+            <div class="drawer-tray-bar"><span>Choose a folder</span><button type="button" class="drawer-close" hidden>Close drawer <span aria-hidden="true">↑</span></button></div>
+            <div class="drawer-files">
             <section class="file-group" aria-labelledby="research-group-1">
             <h3 id="research-group-1">Startup and product work</h3>
             <div class="file-grid">
@@ -256,6 +294,7 @@
               </details>
             </div>
           </section>
+            </div>
           </div>
         </div>
       </details>
@@ -270,6 +309,8 @@
         </summary>
         <div class="drawer-slot">
           <div class="drawer-interior">
+            <div class="drawer-tray-bar"><span>Choose a folder</span><button type="button" class="drawer-close" hidden>Close drawer <span aria-hidden="true">↑</span></button></div>
+            <div class="drawer-files">
             <section class="file-group" aria-labelledby="publications-group-1">
             <h3 id="publications-group-1">2026</h3>
             <div class="file-grid">
@@ -591,6 +632,7 @@
               </details>
             </div>
           </section>
+            </div>
           </div>
         </div>
       </details>
@@ -605,6 +647,8 @@
         </summary>
         <div class="drawer-slot">
           <div class="drawer-interior">
+            <div class="drawer-tray-bar"><span>Choose a folder</span><button type="button" class="drawer-close" hidden>Close drawer <span aria-hidden="true">↑</span></button></div>
+            <div class="drawer-files">
             <section class="file-group" aria-labelledby="experience-group-1">
             <h3 id="experience-group-1">Startup and industry work</h3>
             <div class="file-grid">
@@ -786,20 +830,14 @@
               </details>
             </div>
           </section>
+            </div>
           </div>
         </div>
       </details>
         </div>
       </section>
 
-        <section class="news" id="news" aria-labelledby="news-title">
-          <h2 id="news-title">Recent news</h2>
-          <ul>
-            <li><time datetime="2026-10">Oct 2026</time><p>Presented a lightning talk on mutual adaptation at HFES ASPIRE in Reno.</p></li>
-            <li><time datetime="2026-06">Jun 2026</time><p>Named a recipient of the <a href="https://www.hfes.org/AMP_EDN/1655/Student-Wins-Annual-DWJ%E2%80%AFAward-788.amp.html">Dieter W. Jahns Student Award</a> for research on trust in interconnected human–AI teams.</p></li>
-            <li><time datetime="2026-05">May 2026</time><p>Our <a href="#cscw-trust-contagion">study of trust across human–AI teams</a> appeared in Proceedings of the ACM on Human-Computer Interaction.</p></li>
-          </ul>
-        </section>
+        </div>
       </div>
     </div>
   </main>
