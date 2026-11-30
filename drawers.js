@@ -39,7 +39,7 @@ for (const drawer of document.querySelectorAll('.archive-drawer')) {
       if (!drawer.open) return;
 
       const bounds = drawer.getBoundingClientRect();
-      const spaceNeeded = bounds.bottom - window.innerHeight + 24;
+      const spaceNeeded = front.getBoundingClientRect().bottom - window.innerHeight + 24;
       const scrollRoom = bounds.top - 64;
       if (spaceNeeded > 0 && scrollRoom > 0) {
         window.scrollBy({top: Math.min(spaceNeeded, scrollRoom), behavior: reducedMotion.matches ? 'instant' : 'smooth'});
