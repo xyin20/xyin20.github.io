@@ -1,44 +1,25 @@
-const deskStage = document.querySelector('.desk-stage');
-const viewToggle = deskStage.querySelector('.view-toggle');
+const deskScene = document.querySelector('.desk-scene');
+const deskEdge = deskScene.querySelector('.desk-edge');
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-let pinnedFront = false;
 let viewFrame;
 
-viewToggle.hidden = false;
-deskStage.dataset.interactive = '';
-
-function setDeskView(amount) {
-  deskStage.style.setProperty('--desk-progress', amount.toFixed(3));
-}
-
-deskStage.addEventListener('pointermove', (event) => {
-  if (event.pointerType !== 'mouse' || pinnedFront || reducedMotion.matches) return;
+deskScene.addEventListener('pointermove', (event) => {
+  if (event.pointerType !== 'mouse' || reducedMotion.matches) return;
 
   cancelAnimationFrame(viewFrame);
-  if (event.target.closest('.model-front a')) return;
+  if (event.target.closest('.desktop-surface a')) return;
 
   const pointerY = event.clientY;
   viewFrame = requestAnimationFrame(() => {
-    const {top, height} = deskStage.getBoundingClientRect();
-    const progress = ((pointerY - top) / height - .34) / .48;
-    setDeskView(Math.max(0, Math.min(1, progress)));
+    const edge = deskEdge.getBoundingClientRect();
+    const progress = Math.max(0, Math.min(1, (pointerY - edge.top + 105) / (105 + edge.height)));
+    deskScene.style.setProperty('--desk-progress', progress.toFixed(3));
   });
 });
 
-deskStage.addEventListener('pointerleave', (event) => {
-  if (event.pointerType !== 'mouse' || pinnedFront || reducedMotion.matches) return;
-
+deskScene.addEventListener('pointerleave', () => {
   cancelAnimationFrame(viewFrame);
-  const lowerEdge = deskStage.getBoundingClientRect().bottom;
-  setDeskView(event.clientY >= lowerEdge ? 1 : 0);
-});
-
-viewToggle.addEventListener('click', () => {
-  cancelAnimationFrame(viewFrame);
-  pinnedFront = !pinnedFront;
-  viewToggle.setAttribute('aria-pressed', String(pinnedFront));
-  if (pinnedFront) setDeskView(1);
-  else deskStage.style.removeProperty('--desk-progress');
+  deskScene.style.removeProperty('--desk-progress');
 });
 
 for (const drawer of document.querySelectorAll('.archive-drawer')) {
