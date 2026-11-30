@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Xiaoyun Yin’s Desk | Human–AI Design and Research</title>
   <meta name="description" content="Explore Xiaoyun Yin’s desk, an interactive archive of human–AI design projects, publications, and professional experience.">
-  <meta name="theme-color" content="#202d2b">
+  <meta name="theme-color" content="#33443b">
   <link rel="canonical" href="https://xyin20.github.io/">
   <link rel="icon" href="assets/favicon.png" type="image/png">
-  <link rel="stylesheet" href="styles.css?v=wooden-pedestal">
-  <script src="drawers.js?v=wooden-pedestal" defer></script>
+  <link rel="stylesheet" href="styles.css?v=desk">
+  <script src="drawers.js?v=desk" defer></script>
   <meta property="og:type" content="website">
   <meta property="og:title" content="Xiaoyun Yin’s Desk | Human–AI Design and Research">
   <meta property="og:description" content="Explore an interactive archive of human–AI projects, publications, and experience.">
@@ -20,79 +20,58 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <main id="main" tabindex="-1" class="workstation">
-    <div class="desk-scene" id="desk-view">
-      <div class="desktop-surface" id="about">
-        <div class="desktop-inner">
-          <header class="surface-header">
-            <a class="wordmark" href="#about">Xiaoyun Yin</a>
-            <nav aria-label="Main navigation">
-              <ul>
-                <li><a href="#research">Projects</a></li>
-                <li><a href="#publications">Papers</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#cv">CVs</a></li>
-                <li><a href="#contact">Contact</a></li>
-              </ul>
-            </nav>
-          </header>
-          <section class="desk-mat" aria-labelledby="intro-title">
-            <div class="intro-content">
-              <p class="eyebrow">Human–AI design and research</p>
-              <h1 id="intro-title">Designing how people work with AI.</h1>
-              <p class="intro-copy">I’m Xiaoyun Yin, a Human Systems Engineering PhD candidate at Arizona State University. I build AI interfaces and study when people trust and rely on them, how fatigue affects work, and how teams adapt.</p>
-            </div>
-            <figure class="portrait">
-              <img src="assets/xiaoyun-yin.png" alt="Portrait of Xiaoyun Yin" width="800" height="800" fetchpriority="high">
-              <figcaption>Arizona State University</figcaption>
-            </figure>
-          </section>
-          <div class="desktop-resources">
-            <section class="surface-panel" id="cv" aria-labelledby="cv-title">
-              <h2 id="cv-title">CVs</h2>
-              <ul>
-                <li><a href="assets/xiaoyun-yin-academic-cv.pdf">Academic CV <span>PDF <span aria-hidden="true">↗</span></span></a></li>
-                <li><a href="assets/xiaoyun-yin-research-resume.pdf">Research résumé <span>PDF <span aria-hidden="true">↗</span></span></a></li>
-              </ul>
-            </section>
-            <section class="surface-panel" aria-labelledby="links-title">
-              <h2 id="links-title">Profiles</h2>
-              <ul>
-                <li><a href="https://scholar.google.com/citations?user=anQylsgAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a></li>
-                <li><a href="https://labs.engineering.asu.edu/gorman/profile/xiaoyun-yin">Systems Psychology Lab <span aria-hidden="true">↗</span></a></li>
-                <li><a href="https://github.com/xyin20">GitHub <span aria-hidden="true">↗</span></a></li>
-              </ul>
-            </section>
-            <section class="surface-panel" id="contact" aria-labelledby="contact-title">
-              <h2 id="contact-title">Get in touch</h2>
-              <ul>
-                <li><a href="mailto:xiaoyun.yin@asu.edu">xiaoyun.yin@asu.edu <span aria-hidden="true">↗</span></a></li>
-                <li><a href="https://www.linkedin.com/in/xiaoyun-yin-58346b1a6/">LinkedIn <span aria-hidden="true">↗</span></a></li>
-              </ul>
-            </section>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#about">Xiaoyun Yin’s desk</a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#research">Projects</a></li>
+          <li><a href="#publications">Papers</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1" class="desk">
+    <div class="wrap desk-layout">
+      <section class="desktop-intro" id="about" aria-labelledby="intro-title">
+        <div class="intro-sheet">
+          <p class="eyebrow">Human–AI design and research</p>
+          <h1 id="intro-title">Designing how people <em>work with AI.</em></h1>
+          <p class="intro-copy">I’m Xiaoyun Yin, a Human Systems Engineering PhD candidate at Arizona State University. I build AI interfaces and study when people trust and rely on them, how fatigue affects work, and how teams adapt.</p>
+          <div class="intro-links">
+            <a class="button" href="#research">Open the archive <span aria-hidden="true">↓</span></a>
+            <a href="https://scholar.google.com/citations?user=anQylsgAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-      </div>
-      <div class="desk-edge">
-        <div class="edge-navigation">
-          <a class="edge-handle" href="#news">Recent news <span aria-hidden="true">↓</span></a>
-          <a class="edge-handle" href="#work">Explore the drawers <span aria-hidden="true">↓</span></a>
-        </div>
-      </div>
-      <div class="desk-under">
+        <aside class="identity" aria-label="Desk owner">
+          <figure class="portrait">
+            <img src="assets/xiaoyun-yin.png" alt="Portrait of Xiaoyun Yin" width="800" height="800" fetchpriority="high">
+            <figcaption><a href="https://labs.engineering.asu.edu/gorman/profile/xiaoyun-yin">Systems Psychology Lab <span aria-hidden="true">↗</span></a></figcaption>
+          </figure>
+          <a class="owner-plate" href="#education">Xiaoyun Yin<span>Arizona State University</span></a>
+        </aside>
+      </section>
+
       <section class="work" id="work" aria-labelledby="work-title">
-        <h2 class="visually-hidden" id="work-title">Archive drawers</h2>
-        <div class="archive-cabinet" id="vision">
+        <div class="archive-heading" id="vision">
+          <h2 id="work-title">Desk archive</h2>
+          <p>Pull a handle or select a drawer, then open a folder.</p>
+        </div>
+        <div class="archive-cabinet">
       <details class="archive-drawer project-archive" id="research" name="desk-archive">
         <summary class="drawer-front">
-          <span class="drawer-title">Projects</span>
+          <span class="drawer-label">
+            <span class="drawer-title">Projects</span>
+            <span class="drawer-subtitle">Interfaces, experiments, and research tools</span>
+          </span>
           <span class="drawer-count">11 files</span>
           <span class="drawer-handle" aria-hidden="true"></span>
         </summary>
         <div class="drawer-slot">
           <div class="drawer-interior">
-            <div class="drawer-tray-bar"><span>Choose a folder</span><button type="button" class="drawer-close" hidden>Close drawer <span aria-hidden="true">↑</span></button></div>
-            <div class="drawer-files">
             <section class="file-group" aria-labelledby="research-group-1">
             <h3 id="research-group-1">Startup and product work</h3>
             <div class="file-grid">
@@ -254,20 +233,20 @@
               </details>
             </div>
           </section>
-            </div>
           </div>
         </div>
       </details>
       <details class="archive-drawer paper-archive" id="publications" name="desk-archive">
         <summary class="drawer-front">
-          <span class="drawer-title">Papers</span>
+          <span class="drawer-label">
+            <span class="drawer-title">Papers</span>
+            <span class="drawer-subtitle">Journal articles, proceedings, and a position paper</span>
+          </span>
           <span class="drawer-count">18 files</span>
           <span class="drawer-handle" aria-hidden="true"></span>
         </summary>
         <div class="drawer-slot">
           <div class="drawer-interior">
-            <div class="drawer-tray-bar"><span>Choose a folder</span><button type="button" class="drawer-close" hidden>Close drawer <span aria-hidden="true">↑</span></button></div>
-            <div class="drawer-files">
             <section class="file-group" aria-labelledby="publications-group-1">
             <h3 id="publications-group-1">2026</h3>
             <div class="file-grid">
@@ -589,20 +568,20 @@
               </details>
             </div>
           </section>
-            </div>
           </div>
         </div>
       </details>
       <details class="archive-drawer experience-archive" id="experience" name="desk-archive">
         <summary class="drawer-front">
-          <span class="drawer-title">Experience</span>
+          <span class="drawer-label">
+            <span class="drawer-title">Experience</span>
+            <span class="drawer-subtitle">Startup work, research, teaching, and education</span>
+          </span>
           <span class="drawer-count">12 files</span>
           <span class="drawer-handle" aria-hidden="true"></span>
         </summary>
         <div class="drawer-slot">
           <div class="drawer-interior">
-            <div class="drawer-tray-bar"><span>Choose a folder</span><button type="button" class="drawer-close" hidden>Close drawer <span aria-hidden="true">↑</span></button></div>
-            <div class="drawer-files">
             <section class="file-group" aria-labelledby="experience-group-1">
             <h3 id="experience-group-1">Startup and industry work</h3>
             <div class="file-grid">
@@ -784,30 +763,30 @@
               </details>
             </div>
           </section>
-            </div>
           </div>
         </div>
       </details>
         </div>
       </section>
 
-        <details class="news-scrolls" id="news">
-          <summary class="news-rolls">
-            <span class="roll-cluster" aria-hidden="true">
-              <span class="paper-roll"></span>
-              <span class="paper-roll"></span>
-              <span class="paper-roll"></span>
-            </span>
-            <span class="news-roll-label">Recent news <span aria-hidden="true">↓</span></span>
-          </summary>
-          <div class="news-sheet-slot">
-            <ul class="news-sheet">
-              <li id="news-aspire"><time datetime="2026-10">Oct 2026</time><p>Presented a lightning talk on mutual adaptation at HFES ASPIRE in Reno.</p></li>
-              <li id="news-jahns"><time datetime="2026-06">Jun 2026</time><p>Named a recipient of the <a href="https://www.hfes.org/AMP_EDN/1655/Student-Wins-Annual-DWJ%E2%80%AFAward-788.amp.html">Dieter W. Jahns Student Award</a> for research on trust in interconnected human–AI teams.</p></li>
-              <li id="news-cscw"><time datetime="2026-05">May 2026</time><p>Our <a href="#cscw-trust-contagion">study of trust across human–AI teams</a> appeared in Proceedings of the ACM on Human-Computer Interaction.</p></li>
-            </ul>
-          </div>
-        </details>
+      <div class="desk-notes">
+        <section class="note news" id="news" aria-labelledby="news-title">
+          <h2 id="news-title">Recent news</h2>
+          <ul>
+            <li><time datetime="2026-10">Oct 2026</time><p>Presented a lightning talk on mutual adaptation at HFES ASPIRE in Reno.</p></li>
+            <li><time datetime="2026-06">Jun 2026</time><p>Named a recipient of the <a href="https://www.hfes.org/AMP_EDN/1655/Student-Wins-Annual-DWJ%E2%80%AFAward-788.amp.html">Dieter W. Jahns Student Award</a> for research on trust in interconnected human–AI teams.</p></li>
+            <li><time datetime="2026-05">May 2026</time><p>Our <a href="#cscw-trust-contagion">study of trust across human–AI teams</a> appeared in Proceedings of the ACM on Human-Computer Interaction.</p></li>
+          </ul>
+        </section>
+        <section class="note contact" id="contact" aria-labelledby="contact-title">
+          <h2 id="contact-title">Get in touch</h2>
+          <p>I’m interested in collaborations on human–AI interaction, team coordination, and how to measure both in practice.</p>
+          <ul>
+            <li><a href="mailto:xiaoyun.yin@asu.edu">xiaoyun.yin@asu.edu <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.linkedin.com/in/xiaoyun-yin-58346b1a6/">LinkedIn <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://github.com/xyin20">GitHub <span aria-hidden="true">↗</span></a></li>
+          </ul>
+        </section>
       </div>
     </div>
   </main>
