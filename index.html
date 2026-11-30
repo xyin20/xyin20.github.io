@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Xiaoyun Yin | Human–AI Design and Research</title>
-  <meta name="description" content="Xiaoyun Yin’s portfolio of human–AI interaction research, interface projects, and publications.">
-  <meta name="theme-color" content="#f6f4ee">
+  <title>Xiaoyun Yin’s Desk | Human–AI Design and Research</title>
+  <meta name="description" content="Explore Xiaoyun Yin’s desk, an interactive archive of human–AI design projects, publications, and professional experience.">
+  <meta name="theme-color" content="#33443b">
   <link rel="canonical" href="https://xyin20.github.io/">
   <link rel="icon" href="assets/favicon.png" type="image/png">
-  <link rel="stylesheet" href="styles.css?v=drawers">
-  <script src="drawers.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=desk">
+  <script src="drawers.js?v=desk" defer></script>
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Xiaoyun Yin | Human–AI Design and Research">
-  <meta property="og:description" content="Interface projects and research on how people work with AI.">
+  <meta property="og:title" content="Xiaoyun Yin’s Desk | Human–AI Design and Research">
+  <meta property="og:description" content="Explore an interactive archive of human–AI projects, publications, and experience.">
   <meta property="og:url" content="https://xyin20.github.io/">
   <meta property="og:image" content="https://xyin20.github.io/assets/xiaoyun-yin.png">
   <meta property="og:image:type" content="image/png">
@@ -20,338 +20,778 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="wordmark" href="#about">Xiaoyun Yin</a>
+      <a class="wordmark" href="#about">Xiaoyun Yin’s desk</a>
       <nav aria-label="Main navigation">
         <ul>
           <li><a href="#research">Projects</a></li>
           <li><a href="#publications">Papers</a></li>
           <li><a href="#experience">Experience</a></li>
-          <li><a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↓</span></a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <main id="main" tabindex="-1">
-    <section class="hero wrap" id="about" aria-labelledby="intro-title">
-      <div class="hero-title">
-        <p class="eyebrow">Design and research</p>
-        <h1 id="intro-title">Designing how people<br class="wide-break"> work <em>with AI.</em></h1>
-      </div>
-      <p class="hero-copy">I’m Xiaoyun Yin, a Human Systems Engineering PhD candidate at Arizona State University. I build AI interfaces and study how people use, trust, and coordinate with AI.</p>
-      <div class="hero-actions">
-        <a class="button" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
-        <a class="quiet-link" href="https://scholar.google.com/citations?user=anQylsgAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a>
-      </div>
-      <figure class="portrait">
-        <img src="assets/xiaoyun-yin.png" alt="Portrait of Xiaoyun Yin" width="800" height="800" fetchpriority="high">
-        <figcaption><a href="https://labs.engineering.asu.edu/gorman/profile/xiaoyun-yin">Systems Psychology Lab <span aria-hidden="true">↗</span></a></figcaption>
-      </figure>
-    </section>
+  <main id="main" tabindex="-1" class="desk">
+    <div class="wrap desk-layout">
+      <section class="desktop-intro" id="about" aria-labelledby="intro-title">
+        <div class="intro-sheet">
+          <p class="eyebrow">Human–AI design and research</p>
+          <h1 id="intro-title">Designing how people <em>work with AI.</em></h1>
+          <p class="intro-copy">I’m Xiaoyun Yin, a Human Systems Engineering PhD candidate at Arizona State University. I build AI interfaces and study when people trust and rely on them, how fatigue affects work, and how teams adapt.</p>
+          <div class="intro-links">
+            <a class="button" href="#research">Open the archive <span aria-hidden="true">↓</span></a>
+            <a href="https://scholar.google.com/citations?user=anQylsgAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <aside class="identity" aria-label="Desk owner">
+          <figure class="portrait">
+            <img src="assets/xiaoyun-yin.png" alt="Portrait of Xiaoyun Yin" width="800" height="800" fetchpriority="high">
+            <figcaption><a href="https://labs.engineering.asu.edu/gorman/profile/xiaoyun-yin">Systems Psychology Lab <span aria-hidden="true">↗</span></a></figcaption>
+          </figure>
+          <a class="owner-plate" href="#education">Xiaoyun Yin<span>Arizona State University</span></a>
+        </aside>
+      </section>
 
-    <section class="work wrap" id="work" aria-labelledby="work-title">
-      <div class="work-heading" id="vision">
-        <h2 id="work-title">Selected work</h2>
-        <p id="drawer-instructions">Pull a handle down or select a drawer to open it.</p>
-      </div>
-      <div class="cabinet" aria-describedby="drawer-instructions">
-        <section class="drawer-bank projects" id="research" aria-labelledby="research-title">
-          <h3 id="research-title">Projects</h3>
-          <details class="drawer">
-            <summary class="drawer-front">
-              <span class="drawer-label">
-                <span class="drawer-name">Cartken</span>
-                <span class="drawer-meta">Robotics operations · 2026</span>
-              </span>
-              <span class="drawer-handle" aria-hidden="true"></span>
-            </summary>
-            <div class="drawer-slot">
-              <div class="drawer-tray">
-                <p>Built a web tool for managing bills of materials for autonomous delivery robots. I designed the interface and built the API and retrieval-augmented assistant so that parts information and AI-assisted lookup could sit in the same workflow.</p>
-                <ul class="project-components" aria-label="Project components"><li>Web interface</li><li>Parts data API</li><li>Retrieval assistant</li></ul>
-              </div>
+      <section class="work" id="work" aria-labelledby="work-title">
+        <div class="archive-heading" id="vision">
+          <h2 id="work-title">Desk archive</h2>
+          <p>Pull a handle or select a drawer, then open a folder.</p>
+        </div>
+        <div class="archive-cabinet">
+      <details class="archive-drawer project-archive" id="research" name="desk-archive">
+        <summary class="drawer-front">
+          <span class="drawer-label">
+            <span class="drawer-title">Projects</span>
+            <span class="drawer-subtitle">Interfaces, experiments, and research tools</span>
+          </span>
+          <span class="drawer-count">11 files</span>
+          <span class="drawer-handle" aria-hidden="true"></span>
+        </summary>
+        <div class="drawer-slot">
+          <div class="drawer-interior">
+            <section class="file-group" aria-labelledby="research-group-1">
+            <h3 id="research-group-1">Startup and product work</h3>
+            <div class="file-grid">
+              <details class="archive-file" id="trust-overreliance">
+                <summary class="file-tab">
+                  <span class="file-name">AI trust and overreliance</span>
+                  <span class="file-meta">Current startup work</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <p>I’m working with startups on how people decide when to trust AI, when they follow its recommendations, and when they double-check. I’m interested in interface cues that help users recognize when a recommendation needs verification.</p>
+                  </div>
+                </div>
+              </details>
+              <details class="archive-file" id="fatigue-analysis">
+                <summary class="file-tab">
+                  <span class="file-name">Fatigue analysis</span>
+                  <span class="file-meta">Current startup work</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <p>I’m working on fatigue analysis with startups. I’m interested in how fatigue changes over time and how to present those patterns so people can interpret them in the context of their work.</p>
+                  </div>
+                </div>
+              </details>
+              <details class="archive-file" id="cartken">
+                <summary class="file-tab">
+                  <span class="file-name">Cartken parts workflow</span>
+                  <span class="file-meta">Robotics operations · 2026</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <p>I built a web tool for managing bills of materials for autonomous delivery robots. I designed the interface and built a data API and retrieval-augmented assistant so that parts information and AI-assisted lookup could sit in the same workflow.</p>
+                    <ul class="file-tags" aria-label="Project components"><li>Web interface</li><li>Parts data API</li><li>Retrieval assistant</li></ul>
+                  </div>
+                </div>
+              </details>
+              <details class="archive-file" id="caredroid">
+                <summary class="file-tab">
+                  <span class="file-name">CareDroid guidance prototype</span>
+                  <span class="file-meta">Clinical guidance · 2026</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <p>I built a retrieval pipeline for clinical guidelines and protocols and prototyped an interface for finding that information.</p>
+                    <ul class="file-tags" aria-label="Project components"><li>Retrieval pipeline</li><li>Interface prototyping</li></ul>
+                  </div>
+                </div>
+              </details>
+              <details class="archive-file" id="ziva-wealth">
+                <summary class="file-tab">
+                  <span class="file-name">Ziva Wealth learning app</span>
+                  <span class="file-meta">Financial education · 2025</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <p>I built an interactive prototype with onboarding for financial learning games and a planning tool. I also designed a survey about prospective users’ financial needs and app experience.</p>
+                    <ul class="file-tags" aria-label="Project components"><li>Onboarding</li><li>Interactive prototyping</li><li>Survey design</li></ul>
+                  </div>
+                </div>
+              </details>
+              <details class="archive-file" id="nirsense">
+                <summary class="file-tab">
+                  <span class="file-name">NirSense and ASU study design</span>
+                  <span class="file-meta">Industry research · 2026</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <p>I co-designed an experiment to study human–AI teaming with wearable functional near-infrared spectroscopy. My contributions included the experimental protocol and survey instruments.</p>
+                  </div>
+                </div>
+              </details>
             </div>
-          </details>
-          <details class="drawer">
-            <summary class="drawer-front">
-              <span class="drawer-label">
-                <span class="drawer-name">CareDroid</span>
-                <span class="drawer-meta">Clinical guidance · 2026</span>
-              </span>
-              <span class="drawer-handle" aria-hidden="true"></span>
-            </summary>
-            <div class="drawer-slot">
-              <div class="drawer-tray">
-                <p>Prototyped an interface for finding information in clinical guidelines and protocols. I built the retrieval pipeline underneath it and developed interface prototypes for the application.</p>
-                <ul class="project-components" aria-label="Project components"><li>Clinical guidelines</li><li>Retrieval pipeline</li><li>Interface prototypes</li></ul>
-              </div>
+          </section>
+            <section class="file-group" aria-labelledby="research-group-2">
+            <h3 id="research-group-2">Research and prototypes</h3>
+            <div class="file-grid">
+              <details class="archive-file" id="optempo-demo">
+                <summary class="file-tab">
+                  <span class="file-name">Human–AI interaction simulator</span>
+                  <span class="file-meta">Interactive prototype</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <p>This browser-based walkthrough uses synthetic data to illustrate how to measure changes in human–AI coupling over time. Visitors can explore the dynamics as the simulated AI and team adapt to one another.</p>
+                    <div class="file-links">
+                      <a href="https://xyin20.github.io/human-ai-optempo-sim/">Open the simulator <span aria-hidden="true">↗</span></a>
+                      <a href="https://github.com/xyin20/human-ai-optempo-sim">View the source <span aria-hidden="true">↗</span></a>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details class="archive-file" id="trust-across-teams">
+                <summary class="file-tab">
+                  <span class="file-name">Trust across teams</span>
+                  <span class="file-meta">Multi-site team experiment</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <p>We ran a shared simulated mission with paired teams across two sites. I led graduate research testing how one team’s experience with an AI teammate affected trust in its partner team.</p>
+                    <div class="file-links">
+                      <a href="https://doi.org/10.1177/10711813251374545">Read the study <span aria-hidden="true">↗</span></a>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details class="archive-file" id="mutual-adaptation">
+                <summary class="file-tab">
+                  <span class="file-name">Mutual adaptation</span>
+                  <span class="file-meta">PhD dissertation</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <p>I model people and AI as a coupled system. I use time-series and information-theoretic methods to estimate how each partner’s recent behavior helps predict what the other does next.</p>
+                    <div class="file-links">
+                      <a href="https://arxiv.org/abs/2510.02660">Read the related position paper <span aria-hidden="true">↗</span></a>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details class="archive-file" id="space-testbed">
+                <summary class="file-tab">
+                  <span class="file-name">Resilient space teams</span>
+                  <span class="file-meta">Distributed simulation</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <p>I helped build a simulated space mission with a crew, ground control, and AI assistants. We used it to study how teams reorganize when communication is delayed and how they recover after disruptions.</p>
+                    <div class="file-links">
+                      <a href="https://doi.org/10.1016/j.apergo.2024.104409">Read the study <span aria-hidden="true">↗</span></a>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details class="archive-file" id="asist-testbed">
+                <summary class="file-tab">
+                  <span class="file-name">ASIST Minecraft testbed</span>
+                  <span class="file-meta">Research tool and dataset</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <p>I helped build a Minecraft search-and-rescue testbed for studying artificial social intelligence and team cognition. The project combined behavioral, communication, and physiological records for analysis.</p>
+                    <div class="file-links">
+                      <a href="https://doi.org/10.48349/ASU/BZUZDE">View the study dataset <span aria-hidden="true">↗</span></a>
+                    </div>
+                  </div>
+                </div>
+              </details>
             </div>
-          </details>
-          <details class="drawer">
-            <summary class="drawer-front">
-              <span class="drawer-label">
-                <span class="drawer-name">Trust across teams</span>
-                <span class="drawer-meta">Multi-site team experiment</span>
-              </span>
-              <span class="drawer-handle" aria-hidden="true"></span>
-            </summary>
-            <div class="drawer-slot">
-              <div class="drawer-tray">
-                <p>Designed research around a shared simulated mission run by paired teams at two universities. The setup let us change one team’s experience with an AI teammate and see how trust shifted in its partner team.</p>
-                <a class="tray-link" href="https://doi.org/10.1177/10711813251374545">See the study <span aria-hidden="true">↗</span></a>
-              </div>
+          </section>
+          </div>
+        </div>
+      </details>
+      <details class="archive-drawer paper-archive" id="publications" name="desk-archive">
+        <summary class="drawer-front">
+          <span class="drawer-label">
+            <span class="drawer-title">Papers</span>
+            <span class="drawer-subtitle">Journal articles, proceedings, and a position paper</span>
+          </span>
+          <span class="drawer-count">18 files</span>
+          <span class="drawer-handle" aria-hidden="true"></span>
+        </summary>
+        <div class="drawer-slot">
+          <div class="drawer-interior">
+            <section class="file-group" aria-labelledby="publications-group-1">
+            <h3 id="publications-group-1">2026</h3>
+            <div class="file-grid">
+              <details class="archive-file" id="measuring-influence">
+                <summary class="file-tab">
+                  <span class="file-name">Measuring trust through influence</span>
+                  <span class="file-meta">Ergonomics · 2026</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <h4>Measuring the spread of trust and distrust through influence in human-autonomy teams</h4>
+                    <p class="byline">Elmira Zahmat Doost et al., including Xiaoyun Yin</p>
+                    <p>An information-theoretic measure of interaction patterns predicted team trust and performance during active trust and distrust spreading. Its relationship to trust depended on the experimental context.</p>
+                    <div class="file-links">
+                      <a href="https://doi.org/10.1080/00140139.2026.2738039">Read the paper <span aria-hidden="true">↗</span></a>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details class="archive-file" id="cscw-trust-contagion">
+                <summary class="file-tab">
+                  <span class="file-name">Trust contagion across teams</span>
+                  <span class="file-meta">ACM CSCW · 2026</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <h4>“If They Don’t Even Trust Their AI Teammate, Why Should We?”: Understanding Trust Contagion Across Multiple Human-AI Teams</h4>
+                    <p class="byline">Wen Duan et al., including Xiaoyun Yin</p>
+                    <p>We examined how what one team says and does during a shared task can affect another team’s trust in an AI teammate.</p>
+                    <div class="file-links">
+                      <a href="https://doi.org/10.1145/3788055">Read the paper <span aria-hidden="true">↗</span></a>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details class="archive-file" id="trust-and-distrust">
+                <summary class="file-tab">
+                  <span class="file-name">Spread of trust and distrust</span>
+                  <span class="file-meta">Applied Ergonomics · 2026</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <h4>The spread of trust and distrust in human-AI teams</h4>
+                    <p class="byline">Shiwen Zhou et al., including Xiaoyun Yin</p>
+                    <p>This study tested how verbal and behavioral cues spread trust and distrust within a team and examined whether the mix of human and AI teammates changes those effects.</p>
+                    <div class="file-links">
+                      <a href="https://doi.org/10.1016/j.apergo.2025.104648">Read the paper <span aria-hidden="true">↗</span></a>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details class="archive-file" id="latent-team-processes">
+                <summary class="file-tab">
+                  <span class="file-name">Physiological signals and team performance</span>
+                  <span class="file-meta">HFES · 2026</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <h4>Identifying Latent Processes in Multi-Modal Physiological Signals for Team Performance: An Exploratory Structural Equation Modeling Approach</h4>
+                    <p class="byline">Emanuel Rojas et al., including Xiaoyun Yin</p>
+                    <p>We explored whether measurements from several physiological signals could reveal underlying team processes and how those processes relate to performance.</p>
+                    <div class="file-links">
+                      <a href="https://doi.org/10.1177/10711813261485900">Read the paper <span aria-hidden="true">↗</span></a>
+                    </div>
+                  </div>
+                </div>
+              </details>
             </div>
-          </details>
-          <details class="drawer">
-            <summary class="drawer-front">
-              <span class="drawer-label">
-                <span class="drawer-name">Mutual adaptation</span>
-                <span class="drawer-meta">PhD dissertation</span>
-              </span>
-              <span class="drawer-handle" aria-hidden="true"></span>
-            </summary>
-            <div class="drawer-slot">
-              <div class="drawer-tray">
-                <p>I model people and AI as a coupled system. I use time-series and information-theoretic methods to estimate how each partner’s recent behavior helps predict what the other does next.</p>
-                <a class="tray-link" href="https://arxiv.org/abs/2510.02660">Read related work on mental models <span aria-hidden="true">↗</span></a>
-              </div>
+          </section>
+            <section class="file-group" aria-labelledby="publications-group-2">
+            <h3 id="publications-group-2">2025</h3>
+            <div class="file-grid">
+              <details class="archive-file" id="theory-of-mind">
+                <summary class="file-tab">
+                  <span class="file-name">Theory of mind in AI</span>
+                  <span class="file-meta">CogInterp at NeurIPS · 2025</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <h4>When Researchers Say Mental Model/Theory of Mind of AI, What Are They Really Talking About?</h4>
+                    <p class="byline">Xiaoyun Yin, Elmira Zahmat Doost, Shiwen Zhou, Garima Arya Yadav, and Jamie C. Gorman</p>
+                    <p>This position paper asks what theory-of-mind tests measure when applied to AI. We propose studying how people and AI form expectations about each other during interaction.</p>
+                    <div class="file-links">
+                      <a href="https://arxiv.org/abs/2510.02660">Read the paper <span aria-hidden="true">↗</span></a>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details class="archive-file" id="team-of-teams">
+                <summary class="file-tab">
+                  <span class="file-name">Trust in a team of teams</span>
+                  <span class="file-meta">HFES · 2025</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <h4>Trust Contagion in Team of Teams (ToT) for Human-Autonomy Teaming</h4>
+                    <p class="byline">Xiaoyun Yin et al.</p>
+                    <p>We paired 40 teams across two sites and changed behavior and verbal cues in one team. Trust ratings shifted in the team that experienced those changes and in its partner team.</p>
+                    <div class="file-links">
+                      <a href="https://doi.org/10.1177/10711813251374545">Read the paper <span aria-hidden="true">↗</span></a>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details class="archive-file" id="space-resilience-paper">
+                <summary class="file-tab">
+                  <span class="file-name">Resilience in space teaming</span>
+                  <span class="file-meta">Applied Ergonomics · 2025</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <h4>Observing Resilient Performance in Space-Based Teaming Mission Using Digital Technologies</h4>
+                    <p class="byline">Xiaoyun Yin et al.</p>
+                    <p>We tracked communication and performance during a simulated space mission to see how distributed teams reorganized and recovered after disruptions.</p>
+                    <div class="file-links">
+                      <a href="https://doi.org/10.1016/j.apergo.2024.104409">Read the paper <span aria-hidden="true">↗</span></a>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details class="archive-file" id="trusting-ai-teammates">
+                <summary class="file-tab">
+                  <span class="file-name">Trusting AI teammates</span>
+                  <span class="file-meta">ACM CHI · 2025</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <h4>Trusting Autonomous Teammates in Human-AI Teams — A Literature Review</h4>
+                    <p class="byline">Wen Duan et al., including Xiaoyun Yin</p>
+                    <p>We reviewed 57 studies on how researchers define and measure trust in AI teammates. Reliability and transparency were among the most influential factors, and the review called for more consistent measures.</p>
+                    <div class="file-links">
+                      <a href="https://doi.org/10.1145/3706598.3713527">Read the paper <span aria-hidden="true">↗</span></a>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details class="archive-file" id="human-observer-criterion">
+                <summary class="file-tab">
+                  <span class="file-name">Evaluating AI social intelligence</span>
+                  <span class="file-meta">Topics in Cognitive Science · 2025</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <h4>Establishing Human Observer Criterion in Evaluating Artificial Social Intelligence Agents in a Search and Rescue Task</h4>
+                    <p class="byline">Lixiao Huang et al., including Xiaoyun Yin</p>
+                    <p>We used human observers’ judgments in a Minecraft search-and-rescue team task to establish a baseline for evaluating an artificial social intelligence agent.</p>
+                    <div class="file-links">
+                      <a href="https://doi.org/10.1111/tops.12648">Read the paper <span aria-hidden="true">↗</span></a>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details class="archive-file" id="physiological-synchrony">
+                <summary class="file-tab">
+                  <span class="file-name">Physiological synchrony</span>
+                  <span class="file-meta">HFES · 2025</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <h4>Physiological Synchrony as a Predictor of Team Performance: A Machine Learning Approach</h4>
+                    <p class="byline">Mengyao Li et al., including Xiaoyun Yin</p>
+                    <p>In a mission-planning study, models that included physiological synchrony between teammates predicted team performance better than models using individual measurements alone.</p>
+                    <div class="file-links">
+                      <a href="https://doi.org/10.1177/10711813251357937">Read the paper <span aria-hidden="true">↗</span></a>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details class="archive-file" id="trust-self-reports">
+                <summary class="file-tab">
+                  <span class="file-name">Sensitivity of trust self-reports</span>
+                  <span class="file-meta">HFES · 2025</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <h4>Sensitivity of Self-Report Measures of Trust in Human-Autonomy Teaming</h4>
+                    <p class="byline">Shiwen Zhou et al., including Xiaoyun Yin</p>
+                    <p>We compared how sensitive different self-report measures were to changes in trust during human–autonomy teaming.</p>
+                    <div class="file-links">
+                      <a href="https://doi.org/10.1177/10711813251369395">Read the paper <span aria-hidden="true">↗</span></a>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details class="archive-file" id="distributed-space-testbed">
+                <summary class="file-tab">
+                  <span class="file-name">Distributed space testbed</span>
+                  <span class="file-meta">AAAI Spring Symposium · 2025</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <h4>A Distributed Teaming Testbed for Human-Machine Collaboration in Futuristic Space Missions</h4>
+                    <p class="byline">Elmira Zahmat Doost, Xiaoyun Yin, Shiwen Zhou, David A. Grimm, Nancy J. Cooke, and Jamie C. Gorman</p>
+                    <p>We introduce a testbed where a crew, robotic agents, and ground control work together under different communication conditions.</p>
+                    <div class="file-links">
+                      <a href="https://doi.org/10.1609/AAAISS.V5I1.35576">Read the paper <span aria-hidden="true">↗</span></a>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details class="archive-file" id="animal-human-machine">
+                <summary class="file-tab">
+                  <span class="file-name">Animal–human–machine teaming</span>
+                  <span class="file-meta">AAAI Fall Symposium · 2025</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <h4>Birds of a Different Feather Flock Together: Exploring Opportunities and Challenges in Animal-Human-Machine Teaming</h4>
+                    <p class="byline">Myke C. Cohen, Xiaoyun Yin, David A. Grimm, and Reuth Mirsky</p>
+                    <p>This paper explores what animals, people, and machines each bring to shared tasks and which coordination challenges arise when all three work together.</p>
+                    <div class="file-links">
+                      <a href="https://ojs.aaai.org/index.php/AAAI-SS/article/view/36945">Read the paper <span aria-hidden="true">↗</span></a>
+                    </div>
+                  </div>
+                </div>
+              </details>
             </div>
-          </details>
-          <details class="drawer">
-            <summary class="drawer-front">
-              <span class="drawer-label">
-                <span class="drawer-name">Resilient space teams</span>
-                <span class="drawer-meta">Distributed simulation</span>
-              </span>
-              <span class="drawer-handle" aria-hidden="true"></span>
-            </summary>
-            <div class="drawer-slot">
-              <div class="drawer-tray">
-                <p>I helped build a distributed testbed for simulated space missions. I used it to study how communication delays affect coordination among ground control, crew, and AI assistants, and to measure how teams recover.</p>
-                <a class="tray-link" href="https://doi.org/10.1016/j.apergo.2024.104409">See the study <span aria-hidden="true">↗</span></a>
-              </div>
+          </section>
+            <section class="file-group" aria-labelledby="publications-group-3">
+            <h3 id="publications-group-3">2024 and earlier</h3>
+            <div class="file-grid">
+              <details class="archive-file" id="trust-over-time">
+                <summary class="file-tab">
+                  <span class="file-name">How trust evolves over time</span>
+                  <span class="file-meta">ACM CSCW · 2024</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <h4>Understanding the Evolvement of Trust Over Time Within Human-AI Teams</h4>
+                    <p class="byline">Wen Duan et al., including Xiaoyun Yin</p>
+                    <p>We followed changes in trust during a collaborative task to understand how team interaction shapes trust as people gain experience with an AI teammate.</p>
+                    <div class="file-links">
+                      <a href="https://doi.org/10.1145/3687060">Read the paper <span aria-hidden="true">↗</span></a>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details class="archive-file" id="social-aspects-of-trust">
+                <summary class="file-tab">
+                  <span class="file-name">Social and emotional aspects of trust</span>
+                  <span class="file-meta">HFES · 2024</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <h4>Getting Along With Autonomous Teammates: Understanding the Socio-Emotional and Teaming Aspects of Trust in Human-Autonomy Teams</h4>
+                    <p class="byline">Wen Duan et al., including Xiaoyun Yin</p>
+                    <p>This study examines how the social and emotional qualities of a teaming experience relate to trust in an autonomous teammate.</p>
+                    <div class="file-links">
+                      <a href="https://doi.org/10.1177/10711813241272123">Read the paper <span aria-hidden="true">↗</span></a>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details class="archive-file" id="entropy-and-trust">
+                <summary class="file-tab">
+                  <span class="file-name">Entropy and trust dynamics</span>
+                  <span class="file-meta">HFES · 2024</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <h4>Exploring Dynamic Influences on Trust in Human-Autonomy Teaming: An Entropy and Event Layer Analysis</h4>
+                    <p class="byline">Xiaoyun Yin and Jamie C. Gorman</p>
+                    <p>We use changes in interaction patterns and task events to explore how trust develops during human–autonomy teaming.</p>
+                    <div class="file-links">
+                      <a href="https://doi.org/10.1177/10711813241286505">Read the paper <span aria-hidden="true">↗</span></a>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details class="archive-file" id="modeling-space-coordination">
+                <summary class="file-tab">
+                  <span class="file-name">Modeling space coordination</span>
+                  <span class="file-meta">HFES · 2024</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <h4>Distributed Space Team Coordination: An Agent-Based Modeling and Simulation Approach</h4>
+                    <p class="byline">Xiaoyun Yin and Jamie C. Gorman</p>
+                    <p>We developed an agent-based simulation for exploring coordination under communication delays before running experiments with human teams.</p>
+                    <div class="file-links">
+                      <a href="https://doi.org/10.1177/10711813241286506">Read the paper <span aria-hidden="true">↗</span></a>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details class="archive-file" id="future-space-scenario">
+                <summary class="file-tab">
+                  <span class="file-name">Future space operations scenario</span>
+                  <span class="file-meta">HFES · 2022</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <h4>Development of a Distributed Teaming Scenario for Future Space Operations</h4>
+                    <p class="byline">Xiaoyun Yin et al.</p>
+                    <p>This paper describes how we designed a scenario for studying coordination between people and autonomous systems across locations in future space missions.</p>
+                    <div class="file-links">
+                      <a href="https://doi.org/10.1177/1071181322661405">Read the paper <span aria-hidden="true">↗</span></a>
+                    </div>
+                  </div>
+                </div>
+              </details>
             </div>
-          </details>
-        </section>
-        <section class="drawer-bank papers" id="publications" aria-labelledby="publications-title">
-          <h3 id="publications-title">Papers</h3>
-          <details class="drawer">
-            <summary class="drawer-front">
-              <span class="drawer-label">
-                <span class="drawer-name">Trust contagion across teams</span>
-                <span class="drawer-meta">CSCW · 2026</span>
-              </span>
-              <span class="drawer-handle" aria-hidden="true"></span>
-            </summary>
-            <div class="drawer-slot">
-              <div class="drawer-tray">
-                <h4>“If They Don’t Even Trust Their AI Teammate, Why Should We?”: Understanding Trust Contagion Across Multiple Human-AI Teams</h4>
-                <p class="byline">Wen Duan et al., including Xiaoyun Yin</p>
-                <p>When two human–AI teams work on a shared task, what one team says and does can shape the other team’s trust. We studied how trust and distrust spread across that team boundary as people worked together.</p>
-                <a class="tray-link" href="https://doi.org/10.1145/3788055">Read the paper <span aria-hidden="true">↗</span></a>
-              </div>
+          </section>
+          </div>
+        </div>
+      </details>
+      <details class="archive-drawer experience-archive" id="experience" name="desk-archive">
+        <summary class="drawer-front">
+          <span class="drawer-label">
+            <span class="drawer-title">Experience</span>
+            <span class="drawer-subtitle">Startup work, research, teaching, and education</span>
+          </span>
+          <span class="drawer-count">12 files</span>
+          <span class="drawer-handle" aria-hidden="true"></span>
+        </summary>
+        <div class="drawer-slot">
+          <div class="drawer-interior">
+            <section class="file-group" aria-labelledby="experience-group-1">
+            <h3 id="experience-group-1">Startup and industry work</h3>
+            <div class="file-grid">
+              <details class="archive-file" id="startup-collaborations">
+                <summary class="file-tab">
+                  <span class="file-name">Startup collaborations</span>
+                  <span class="file-meta">Current work</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <p>My current startup collaborations focus on AI trust, user overreliance, and fatigue analysis. I bring a human factors perspective to how teams frame these questions and connect them to product decisions.</p>
+                    <div class="file-links">
+                      <a href="#trust-overreliance">AI trust project <span aria-hidden="true">↓</span></a>
+                      <a href="#fatigue-analysis">Fatigue analysis project <span aria-hidden="true">↓</span></a>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details class="archive-file" id="cartken-experience">
+                <summary class="file-tab">
+                  <span class="file-name">Cartken</span>
+                  <span class="file-meta">Intern · 2026</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <p>I contributed to software for autonomous delivery robot operations, bringing a web interface, parts-management data, and an AI assistant together.</p>
+                    <div class="file-links">
+                      <a href="#cartken">Open the project file <span aria-hidden="true">↓</span></a>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details class="archive-file" id="caredroid-experience">
+                <summary class="file-tab">
+                  <span class="file-name">CareDroid</span>
+                  <span class="file-meta">Intern · 2026</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <p>I worked on an AI feature for retrieving clinical guidance and built interface prototypes for a healthcare workflow.</p>
+                    <div class="file-links">
+                      <a href="#caredroid">Open the project file <span aria-hidden="true">↓</span></a>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details class="archive-file" id="ziva-experience">
+                <summary class="file-tab">
+                  <span class="file-name">Ziva Wealth</span>
+                  <span class="file-meta">Intern · 2025</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <p>I worked on financial education tools, interactive prototyping, and customer research.</p>
+                    <div class="file-links">
+                      <a href="#ziva-wealth">Open the project file <span aria-hidden="true">↓</span></a>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details class="archive-file" id="collaboration-intelligence">
+                <summary class="file-tab">
+                  <span class="file-name">Collaboration Intelligence</span>
+                  <span class="file-meta">Entrepreneurial lead · NSF I-Corps</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <p>I interviewed more than 20 practitioners to learn how organizations could use research on human–AI teamwork and what they would need from a service that measures it.</p>
+                  </div>
+                </div>
+              </details>
             </div>
-          </details>
-          <details class="drawer">
-            <summary class="drawer-front">
-              <span class="drawer-label">
-                <span class="drawer-name">Trust in a team of teams</span>
-                <span class="drawer-meta">HFES · 2025</span>
-              </span>
-              <span class="drawer-handle" aria-hidden="true"></span>
-            </summary>
-            <div class="drawer-slot">
-              <div class="drawer-tray">
-                <h4>Trust Contagion in Team of Teams (ToT) for Human-Autonomy Teaming</h4>
-                <p class="byline">Xiaoyun Yin et al.</p>
-                <p>We paired 40 teams across two sites and manipulated an AI teammate’s behavior and verbal cues in one team. Trust ratings shifted in both the team that directly experienced the manipulation and its partner team.</p>
-                <a class="tray-link" href="https://doi.org/10.1177/10711813251374545">Read the paper <span aria-hidden="true">↗</span></a>
-              </div>
+          </section>
+            <section class="file-group" aria-labelledby="experience-group-2">
+            <h3 id="experience-group-2">Research, teaching, and education</h3>
+            <div class="file-grid">
+              <details class="archive-file" id="systems-psychology-lab">
+                <summary class="file-tab">
+                  <span class="file-name">Systems Psychology Lab</span>
+                  <span class="file-meta">Research associate · ASU</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <p>I lead graduate research on how trust spreads within and across human–AI teams. I design collaborative tasks, study repeated measures of trust, and analyze team behavior over time.</p>
+                    <div class="file-links">
+                      <a href="https://labs.engineering.asu.edu/gorman/profile/xiaoyun-yin">View my lab profile <span aria-hidden="true">↗</span></a>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details class="archive-file" id="chart-experience">
+                <summary class="file-tab">
+                  <span class="file-name">Human, AI, and Robot Teaming</span>
+                  <span class="file-meta">Graduate service assistant · ASU</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <p>I contributed to the Artificial Social Intelligence for Successful Teams program, combining testbed development, multimodal data integration, and long-term research data curation.</p>
+                    <div class="file-links">
+                      <a href="#asist-testbed">Open the testbed file <span aria-hidden="true">↓</span></a>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details class="archive-file" id="teaching">
+                <summary class="file-tab">
+                  <span class="file-name">Teaching and mentoring</span>
+                  <span class="file-meta">Arizona State University</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <p>I co-taught Foundations of Human Factors and mentor undergraduate researchers. I train students to run studies and work with behavioral and physiological data.</p>
+                  </div>
+                </div>
+              </details>
+              <details class="archive-file" id="nirsense-experience">
+                <summary class="file-tab">
+                  <span class="file-name">NirSense collaboration</span>
+                  <span class="file-meta">Co-investigator · 2026</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <p>I worked with an industry and academic team to design a human–AI teaming study around wearable fNIRS, contributing to the experimental protocol and survey development.</p>
+                    <div class="file-links">
+                      <a href="#nirsense">Open the study design file <span aria-hidden="true">↓</span></a>
+                    </div>
+                  </div>
+                </div>
+              </details>
+              <details class="archive-file" id="culture-and-decision-science">
+                <summary class="file-tab">
+                  <span class="file-name">Culture and Decision Science</span>
+                  <span class="file-meta">Research assistant · ASU</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <p>I analyzed survey data at ASU’s Culture and Decision Science Network Lab, building experience in quantitative research and statistical analysis.</p>
+                  </div>
+                </div>
+              </details>
+              <details class="archive-file" id="research-community">
+                <summary class="file-tab">
+                  <span class="file-name">Research community</span>
+                  <span class="file-meta">Workshop leadership and peer review</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <p>I chaired a workshop on human–AI teaming research at IEEE CogSIMA and review work in human factors, human–computer interaction, and related areas.</p>
+                  </div>
+                </div>
+              </details>
+              <details class="archive-file" id="education">
+                <summary class="file-tab">
+                  <span class="file-name">Education</span>
+                  <span class="file-meta">Arizona State University</span>
+                  <span class="file-toggle" aria-hidden="true"></span>
+                </summary>
+                <div class="file-slot">
+                  <div class="file-paper">
+                    <p>My training spans human systems engineering, psychology, and sociology.</p>
+                    <dl class="degree-list">
+                      <div><dt>PhD, Human Systems Engineering</dt><dd>Expected December 2027</dd></div>
+                      <div><dt>MS, Human Systems Engineering</dt><dd>2022</dd></div>
+                      <div><dt>BS, Psychology and BS, Sociology</dt><dd>2020</dd></div>
+                    </dl>
+                  </div>
+                </div>
+              </details>
             </div>
-          </details>
-          <details class="drawer">
-            <summary class="drawer-front">
-              <span class="drawer-label">
-                <span class="drawer-name">Theory of mind in AI</span>
-                <span class="drawer-meta">CogInterp at NeurIPS · 2025</span>
-              </span>
-              <span class="drawer-handle" aria-hidden="true"></span>
-            </summary>
-            <div class="drawer-slot">
-              <div class="drawer-tray">
-                <h4>When Researchers Say Mental Model/Theory of Mind of AI, What Are They Really Talking About?</h4>
-                <p class="byline">Xiaoyun Yin, Elmira Zahmat Doost, Shiwen Zhou, Garima Arya Yadav, and Jamie C. Gorman</p>
-                <p>This position paper asks what theory-of-mind tests actually measure when they’re applied to AI. We propose studying how people and AI form expectations about each other during interaction.</p>
-                <a class="tray-link" href="https://arxiv.org/abs/2510.02660">Read the position paper <span aria-hidden="true">↗</span></a>
-              </div>
-            </div>
-          </details>
-          <details class="drawer">
-            <summary class="drawer-front">
-              <span class="drawer-label">
-                <span class="drawer-name">Resilience in space teaming</span>
-                <span class="drawer-meta">Applied Ergonomics · 2025</span>
-              </span>
-              <span class="drawer-handle" aria-hidden="true"></span>
-            </summary>
-            <div class="drawer-slot">
-              <div class="drawer-tray">
-                <h4>Observing Resilient Performance in Space-Based Teaming Mission Using Digital Technologies</h4>
-                <p class="byline">Xiaoyun Yin et al.</p>
-                <p>We used a simulated space mission to observe how distributed teams adapted to disruptions. We tracked changes in communication and performance to see how teams reorganized and recovered.</p>
-                <a class="tray-link" href="https://doi.org/10.1016/j.apergo.2024.104409">Read the paper <span aria-hidden="true">↗</span></a>
-              </div>
-            </div>
-          </details>
-          <details class="drawer">
-            <summary class="drawer-front">
-              <span class="drawer-label">
-                <span class="drawer-name">Trusting AI teammates</span>
-                <span class="drawer-meta">CHI · 2025</span>
-              </span>
-              <span class="drawer-handle" aria-hidden="true"></span>
-            </summary>
-            <div class="drawer-slot">
-              <div class="drawer-tray">
-                <h4>Trusting Autonomous Teammates in Human-AI Teams — A Literature Review</h4>
-                <p class="byline">Wen Duan et al., including Xiaoyun Yin</p>
-                <p>We reviewed 57 studies to see how researchers define and measure trust in AI teammates. Reliability and transparency were influential, and the review identified a need for more consistent measures.</p>
-                <a class="tray-link" href="https://doi.org/10.1145/3706598.3713527">Read the review <span aria-hidden="true">↗</span></a>
-              </div>
-            </div>
-          </details>
-          <details class="drawer">
-            <summary class="drawer-front">
-              <span class="drawer-label">
-                <span class="drawer-name">Modeling space coordination</span>
-                <span class="drawer-meta">HFES · 2024</span>
-              </span>
-              <span class="drawer-handle" aria-hidden="true"></span>
-            </summary>
-            <div class="drawer-slot">
-              <div class="drawer-tray">
-                <h4>Distributed Space Team Coordination: An Agent-Based Modeling and Simulation Approach</h4>
-                <p class="byline">Xiaoyun Yin and Jamie C. Gorman</p>
-                <p>We built an agent-based simulation to study how teams coordinate when communication takes time. The model provides a way to vary delays and other conditions before running experiments with human teams.</p>
-                <a class="tray-link" href="https://doi.org/10.1177/10711813241286506">Read the paper <span aria-hidden="true">↗</span></a>
-              </div>
-            </div>
-          </details>
-        </section>
-        <section class="drawer-bank experience" id="experience" aria-labelledby="experience-title">
-          <h3 id="experience-title">Experience</h3>
-          <details class="drawer">
-            <summary class="drawer-front">
-              <span class="drawer-label">
-                <span class="drawer-name">Systems Psychology Lab</span>
-                <span class="drawer-meta">Research associate · ASU</span>
-              </span>
-              <span class="drawer-handle" aria-hidden="true"></span>
-            </summary>
-            <div class="drawer-slot">
-              <div class="drawer-tray">
-                <p>I lead graduate research on how trust spreads within and between human–AI teams. My work combines collaborative task design, repeated trust measures, multilevel modeling, and time-series analysis.</p>
-                <a class="tray-link" href="https://labs.engineering.asu.edu/gorman/profile/xiaoyun-yin">View my lab profile <span aria-hidden="true">↗</span></a>
-              </div>
-            </div>
-          </details>
-          <details class="drawer">
-            <summary class="drawer-front">
-              <span class="drawer-label">
-                <span class="drawer-name">Teaching and mentoring</span>
-                <span class="drawer-meta">Arizona State University</span>
-              </span>
-              <span class="drawer-handle" aria-hidden="true"></span>
-            </summary>
-            <div class="drawer-slot">
-              <div class="drawer-tray">
-                <p>I co-taught Foundations of Human Factors and mentor undergraduate researchers on human–AI teaming. I train students to run studies and work with behavioral and physiological data.</p>
-              </div>
-            </div>
-          </details>
-          <details class="drawer">
-            <summary class="drawer-front">
-              <span class="drawer-label">
-                <span class="drawer-name">ASIST testbed development</span>
-                <span class="drawer-meta">Graduate research · ASU</span>
-              </span>
-              <span class="drawer-handle" aria-hidden="true"></span>
-            </summary>
-            <div class="drawer-slot">
-              <div class="drawer-tray">
-                <p>I helped develop a Minecraft testbed for team cognition research in a simulated search-and-rescue task. I integrated behavioral, communication, and physiological measurements for analysis.</p>
-              </div>
-            </div>
-          </details>
-          <details class="drawer">
-            <summary class="drawer-front">
-              <span class="drawer-label">
-                <span class="drawer-name">Collaboration Intelligence</span>
-                <span class="drawer-meta">Entrepreneurial lead · NSF I-Corps</span>
-              </span>
-              <span class="drawer-handle" aria-hidden="true"></span>
-            </summary>
-            <div class="drawer-slot">
-              <div class="drawer-tray">
-                <p>I interviewed more than 20 practitioners to learn how organizations could use research on human–AI teamwork and what they would need from a service that measures it.</p>
-              </div>
-            </div>
-          </details>
-          <details class="drawer" id="education">
-            <summary class="drawer-front">
-              <span class="drawer-label">
-                <span class="drawer-name">Education</span>
-                <span class="drawer-meta">Arizona State University</span>
-              </span>
-              <span class="drawer-handle" aria-hidden="true"></span>
-            </summary>
-            <div class="drawer-slot">
-              <div class="drawer-tray">
-                <dl class="degree-list"><div><dt>PhD, Human Systems Engineering</dt><dd>Expected December 2027</dd></div><div><dt>MS, Human Systems Engineering</dt><dd>2022</dd></div><div><dt>BS, Psychology and BS, Sociology</dt><dd>2020</dd></div></dl>
-              </div>
-            </div>
-          </details>
-        </section>
-      </div>
-    </section>
+          </section>
+          </div>
+        </div>
+      </details>
+        </div>
+      </section>
 
-    <section class="news wrap" id="news" aria-labelledby="news-title">
-      <h2 id="news-title">Recent news</h2>
-      <ul>
-        <li>
-          <time datetime="2026-10">October 2026</time>
-          <p>Presented a lightning talk on mutual adaptation in human–AI teaming at HFES ASPIRE in Reno.</p>
-        </li>
-        <li>
-          <time datetime="2026-06">June 2026</time>
-          <p>Named a recipient of the <a href="https://www.hfes.org/AMP_EDN/1655/Student-Wins-Annual-DWJ%E2%80%AFAward-788.amp.html">Dieter W. Jahns Student Award</a> for research on trust and distrust across interconnected human–AI teams.</p>
-        </li>
-        <li>
-          <time datetime="2026-05">May 2026</time>
-          <p>Our <a href="https://doi.org/10.1145/3788055">study of trust contagion across multiple human–AI teams</a> appeared in Proceedings of the ACM on Human-Computer Interaction.</p>
-        </li>
-      </ul>
-    </section>
-
-    <section class="contact" id="contact" aria-labelledby="contact-title">
-      <div class="wrap contact-inner">
-        <div>
+      <div class="desk-notes">
+        <section class="note news" id="news" aria-labelledby="news-title">
+          <h2 id="news-title">Recent news</h2>
+          <ul>
+            <li><time datetime="2026-10">Oct 2026</time><p>Presented a lightning talk on mutual adaptation at HFES ASPIRE in Reno.</p></li>
+            <li><time datetime="2026-06">Jun 2026</time><p>Named a recipient of the <a href="https://www.hfes.org/AMP_EDN/1655/Student-Wins-Annual-DWJ%E2%80%AFAward-788.amp.html">Dieter W. Jahns Student Award</a> for research on trust in interconnected human–AI teams.</p></li>
+            <li><time datetime="2026-05">May 2026</time><p>Our <a href="#cscw-trust-contagion">study of trust across human–AI teams</a> appeared in Proceedings of the ACM on Human-Computer Interaction.</p></li>
+          </ul>
+        </section>
+        <section class="note contact" id="contact" aria-labelledby="contact-title">
           <h2 id="contact-title">Get in touch</h2>
           <p>I’m interested in collaborations on human–AI interaction, team coordination, and how to measure both in practice.</p>
-        </div>
-        <ul>
-          <li><a href="mailto:xiaoyun.yin@asu.edu">xiaoyun.yin@asu.edu <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://www.linkedin.com/in/xiaoyun-yin-58346b1a6/">LinkedIn <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://github.com/xyin20">GitHub <span aria-hidden="true">↗</span></a></li>
-        </ul>
+          <ul>
+            <li><a href="mailto:xiaoyun.yin@asu.edu">xiaoyun.yin@asu.edu <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.linkedin.com/in/xiaoyun-yin-58346b1a6/">LinkedIn <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://github.com/xyin20">GitHub <span aria-hidden="true">↗</span></a></li>
+          </ul>
+        </section>
       </div>
-    </section>
+    </div>
   </main>
 
-  <footer class="wrap site-footer">
+  <footer class="site-footer">
     <span>Xiaoyun Yin</span>
     <a href="#about">Back to top <span aria-hidden="true">↑</span></a>
   </footer>

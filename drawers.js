@@ -1,4 +1,4 @@
-for (const drawer of document.querySelectorAll('.drawer')) {
+for (const drawer of document.querySelectorAll('.archive-drawer')) {
   const front = drawer.querySelector('.drawer-front');
   const handle = drawer.querySelector('.drawer-handle');
   let pull;
@@ -54,10 +54,25 @@ for (const drawer of document.querySelectorAll('.drawer')) {
   handle.addEventListener('lostpointercapture', (event) => finishPull(event, false));
 }
 
-function openLinkedDrawer() {
-  const target = document.getElementById(window.location.hash.slice(1));
-  if (target instanceof HTMLDetailsElement) target.open = true;
+function revealLinkedFile(hash) {
+  const target = document.getElementById(hash.slice(1));
+  const closedDetails = [];
+  for (let details = target?.closest('details'); details; details = details.parentElement.closest('details')) {
+    if (!details.open) closedDetails.push(details);
+  }
+  if (!closedDetails.length) return;
+
+  const root = document.documentElement;
+  root.classList.add('following-link');
+  for (const details of closedDetails.reverse()) details.open = true;
+  target.scrollIntoView({block: 'start', behavior: 'instant'});
+  target.querySelector('summary')?.focus({preventScroll: true});
+  requestAnimationFrame(() => root.classList.remove('following-link'));
 }
 
-openLinkedDrawer();
-window.addEventListener('hashchange', openLinkedDrawer);
+revealLinkedFile(window.location.hash);
+window.addEventListener('hashchange', () => revealLinkedFile(window.location.hash));
+document.addEventListener('click', (event) => {
+  const link = event.target.closest('a[href^="#"]');
+  if (link?.hash === window.location.hash) revealLinkedFile(link.hash);
+});
