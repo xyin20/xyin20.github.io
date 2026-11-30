@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Xiaoyun Yin’s Desk | Human–AI Design and Research</title>
   <meta name="description" content="Explore Xiaoyun Yin’s desk, an interactive archive of human–AI design projects, publications, and professional experience.">
-  <meta name="theme-color" content="#33443b">
+  <meta name="theme-color" content="#eceff1">
   <link rel="canonical" href="https://xyin20.github.io/">
   <link rel="icon" href="assets/favicon.png" type="image/png">
-  <link rel="stylesheet" href="styles.css?v=desk">
-  <script src="drawers.js?v=desk" defer></script>
+  <link rel="stylesheet" href="styles.css?v=metal">
+  <script src="drawers.js?v=metal" defer></script>
   <meta property="og:type" content="website">
   <meta property="og:title" content="Xiaoyun Yin’s Desk | Human–AI Design and Research">
   <meta property="og:description" content="Explore an interactive archive of human–AI projects, publications, and experience.">
@@ -22,7 +22,7 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="wordmark" href="#about">Xiaoyun Yin’s desk</a>
+      <a class="wordmark" href="#about">Xiaoyun Yin</a>
       <nav aria-label="Main navigation">
         <ul>
           <li><a href="#research">Projects</a></li>
@@ -37,28 +37,48 @@
   <main id="main" tabindex="-1" class="desk">
     <div class="wrap desk-layout">
       <section class="desktop-intro" id="about" aria-labelledby="intro-title">
-        <div class="intro-sheet">
+        <div class="intro-content">
           <p class="eyebrow">Human–AI design and research</p>
-          <h1 id="intro-title">Designing how people <em>work with AI.</em></h1>
+          <h1 id="intro-title">Designing how people work with AI.</h1>
           <p class="intro-copy">I’m Xiaoyun Yin, a Human Systems Engineering PhD candidate at Arizona State University. I build AI interfaces and study when people trust and rely on them, how fatigue affects work, and how teams adapt.</p>
           <div class="intro-links">
-            <a class="button" href="#research">Open the archive <span aria-hidden="true">↓</span></a>
+            <a class="button" href="#work">Explore the drawers <span aria-hidden="true">↓</span></a>
             <a href="https://scholar.google.com/citations?user=anQylsgAAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a>
           </div>
+          <a class="profile-link" href="https://labs.engineering.asu.edu/gorman/profile/xiaoyun-yin">
+            <img src="assets/xiaoyun-yin.png" alt="" width="40" height="40">
+            <span>Systems Psychology Lab <span aria-hidden="true">↗</span></span>
+          </a>
         </div>
-        <aside class="identity" aria-label="Desk owner">
-          <figure class="portrait">
-            <img src="assets/xiaoyun-yin.png" alt="Portrait of Xiaoyun Yin" width="800" height="800" fetchpriority="high">
-            <figcaption><a href="https://labs.engineering.asu.edu/gorman/profile/xiaoyun-yin">Systems Psychology Lab <span aria-hidden="true">↗</span></a></figcaption>
-          </figure>
-          <a class="owner-plate" href="#education">Xiaoyun Yin<span>Arizona State University</span></a>
-        </aside>
+        <div class="desk-stage" id="desk-view">
+          <div class="stage-toolbar">
+            <span>Xiaoyun’s workstation</span>
+            <button class="view-toggle" type="button" aria-pressed="false" hidden>Front view</button>
+          </div>
+          <div class="desk-model">
+            <div class="model-shadow" aria-hidden="true"></div>
+            <span class="model-leg rear-left" aria-hidden="true"></span>
+            <span class="model-leg rear-right" aria-hidden="true"></span>
+            <span class="model-leg front-left" aria-hidden="true"></span>
+            <span class="model-leg front-right" aria-hidden="true"></span>
+            <div class="model-pedestal">
+              <nav class="model-front" aria-label="Workstation drawers">
+                <a href="#research"><span>Projects</span></a>
+                <a href="#publications"><span>Papers</span></a>
+                <a href="#experience"><span>Experience</span></a>
+              </nav>
+            </div>
+            <div class="model-deck" aria-hidden="true"><span></span></div>
+            <div class="model-laptop" aria-hidden="true"></div>
+          </div>
+          <p class="stage-hint">Move toward the front edge to lower the view.</p>
+        </div>
       </section>
 
       <section class="work" id="work" aria-labelledby="work-title">
         <div class="archive-heading" id="vision">
-          <h2 id="work-title">Desk archive</h2>
-          <p>Pull a handle or select a drawer, then open a folder.</p>
+          <h2 id="work-title">Archive drawers</h2>
+          <p>Pull a handle or select a drawer to browse its files.</p>
         </div>
         <div class="archive-cabinet">
       <details class="archive-drawer project-archive" id="research" name="desk-archive">

@@ -1,3 +1,46 @@
+const deskStage = document.querySelector('.desk-stage');
+const viewToggle = deskStage.querySelector('.view-toggle');
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+let pinnedFront = false;
+let viewFrame;
+
+viewToggle.hidden = false;
+deskStage.dataset.interactive = '';
+
+function setDeskView(amount) {
+  deskStage.style.setProperty('--desk-progress', amount.toFixed(3));
+}
+
+deskStage.addEventListener('pointermove', (event) => {
+  if (event.pointerType !== 'mouse' || pinnedFront || reducedMotion.matches) return;
+
+  cancelAnimationFrame(viewFrame);
+  if (event.target.closest('.model-front a')) return;
+
+  const pointerY = event.clientY;
+  viewFrame = requestAnimationFrame(() => {
+    const {top, height} = deskStage.getBoundingClientRect();
+    const progress = ((pointerY - top) / height - .34) / .48;
+    setDeskView(Math.max(0, Math.min(1, progress)));
+  });
+});
+
+deskStage.addEventListener('pointerleave', (event) => {
+  if (event.pointerType !== 'mouse' || pinnedFront || reducedMotion.matches) return;
+
+  cancelAnimationFrame(viewFrame);
+  const lowerEdge = deskStage.getBoundingClientRect().bottom;
+  setDeskView(event.clientY >= lowerEdge ? 1 : 0);
+});
+
+viewToggle.addEventListener('click', () => {
+  cancelAnimationFrame(viewFrame);
+  pinnedFront = !pinnedFront;
+  viewToggle.setAttribute('aria-pressed', String(pinnedFront));
+  if (pinnedFront) setDeskView(1);
+  else deskStage.style.removeProperty('--desk-progress');
+});
+
 for (const drawer of document.querySelectorAll('.archive-drawer')) {
   const front = drawer.querySelector('.drawer-front');
   const handle = drawer.querySelector('.drawer-handle');
